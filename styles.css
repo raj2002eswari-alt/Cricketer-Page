@@ -1,0 +1,90 @@
+.cricket-page-top-section {
+    background-color: #fb4e71;
+    height: 30vh;
+    width: 90vw;
+    padding: 15px;
+}
+.ts-heading {
+    font-family: "Roboto";
+    font-size: 30px;
+    font-weight: bold;
+    color: #ffffff;
+    text-align: left;
+}
+.ts-card-container {
+    text-align: left;
+    font-family: "Roboto";
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.ts-image {
+    width: 100px;
+    height: 140px;
+}
+.cricket-page-buttomsection {
+    background-color: #e6f6ff;
+    height: 80vh;
+    width: 90vw;
+    padding: 20px;
+}
+
+.bs-heading {
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.bs-card-container {
+    font-family: "Roboto";
+    height: 18vh;
+    background-color: white;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+.bs-image {
+    width: 100px;
+    height: 18vh;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.card-text1 {
+    font-size: 15px;
+    font-weight: bold;
+    text-align: left;
+    color: #323f4b;
+    padding: 5px;
+    margin: 5px;
+}
+
+.card-text2 {
+    font-size: 15px;
+    font-weight: normal;
+    text-align: left;
+    color: #888888;
+    padding: 5px;
+    margin: 5px;
+}
+
+.bs-image-end {
+    width: 120px;
+    height: 15vh;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    margin: 10px;
+}
+
+.card-text-end {
+    font-size: 15px;
+    font-weight: normal;
+    text-align: left;
+    color: #323f4b;
+    padding: 5px;
+}
+
+.button {
+    text-align: center;
+}
